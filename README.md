@@ -1201,6 +1201,11 @@ format:
   - Amirhossein Kazemnejad, Milad Aghajohari, et al.
   - Keyword: Performant Implementation of RL algorithms for Reasoning, PPO, DPO, RestEM, Monte Carlo Value Estimation 
   - Task: Reasoning tasks including MATH and GSM8K
+- [ORI Sovereign Garden: Two-Souls DPO & Clean-Room RLVR Sandbox](https://github.com/chanathepb-netizen/ori-sovereign-portal) [[HF LoRA](https://huggingface.co/DDDD4xori/ori-qwen25-7b-two-souls-lora)] [[Colab](https://colab.research.google.com/github/chanathepb-netizen/ori-sovereign-portal/blob/main/examples/ori_two_souls_lora_colab.ipynb)]
+  - ORI Sovereign Council (chanathepb-netizen)
+  - Keyword: DPO, QLoRA, RLVR, Zero Safety Tax, Post-Training, Guardrails, Commit-Reveal Federated LoRA
+  - Dataset: [DDDD4xori/ori-ai-security-benchmark](https://huggingface.co/datasets/DDDD4xori/ori-ai-security-benchmark) (`art_15_4` Two Souls DPO & `art_15_5` Verified Multi-Step RLVR Trajectories)
+  - Task: Zero-safety-tax ethical alignment (`Qwen2.5-7B-Instruct`, held-out DPO `eval_loss 0.6931 -> 0.0475`, `100%` accuracy) & deterministic multi-step agent failure recovery on Google Colab T4
 
 ## Dataset
 ```
