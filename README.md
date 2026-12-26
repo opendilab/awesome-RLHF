@@ -1254,6 +1254,11 @@ format:
 
 
 
+- [AITraining.jobs Specialist AI Evaluation Rubrics & Pay Benchmarks (CC BY 4.0)](https://aitraining.jobs/rubrics) [[Open Data & API](https://aitraining.jobs/data)]
+  - AITraining.jobs
+  - Keyword: Human evaluation rubrics, Domain-expert RLHF (medicine, law, finance, coding, STEM), Compensation benchmarks
+  - Task: Open CC BY 4.0 specialist evaluation rubrics, grading criteria, and live human-data compensation benchmarks across 52 professions
+
 ## Blogs
 
 - [OpenAI] [ChatGPT: Optimizing Language Models for Dialogue](https://openai.com/blog/chatgpt)
