@@ -1088,6 +1088,9 @@ format:
   - Keyword: Care about summary quality, Training loss affect the model behavior, Reward model generalizes to new datasets
   - Code: [official](https://github.com/openai/summarize-from-feedback)
   - Dataset: [TL;DR](https://www.tensorflow.org/datasets/catalog/reddit), [CNN/DM](https://github.com/abisee/cnn-dailymail)
+- [Mastering Complex Control in MOBA Games with Deep Reinforcement Learning](https://arxiv.org/abs/1912.09729)
+  - Deheng Ye, Zhao Liu, Mingfei Sun, Bei Shi, Peilin Zhao, Hao Wu, Hongsheng Yu, Shaojie Yang, Xipeng Wu, Qingwei Guo, Qiaobo Chen, Yinyuting Yin, Hao Zhang, Tengfei Shi, Liang Wang, Qiang Fu, Wei Yang, Lanxiao Huang
+  - Keyword: Dual-Clip PPO, Negative-Advantage Clipping, Policy Optimization, Off-Policy Stability, AAAI 2020
 - [Fine-Tuning Language Models from Human Preferences](https://arxiv.org/abs/1909.08593)
   - Daniel M. Ziegler, Nisan Stiennon, Jeffrey Wu, Tom B. Brown, Alec Radford, Dario Amodei, Paul Christiano, Geoffrey Irving
   - Keyword: Reward learning for language, Continuing text with positive sentiment, Summary task, Physical descriptive
