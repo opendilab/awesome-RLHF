@@ -541,6 +541,10 @@ format:
   - Keyword: Reward Model, Preference, LLM, Optimization, Reinforcement Learning
 ### 2025
 
+- [Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning](https://arxiv.org/abs/2612.32469)
+  - Stephanie Milani, Zhicheng Zhang, Nicholay Topin, Lirong Xia, Fei Fang
+  - Keyword: Preference Elicitation, Interpretable RL, Decision Tree Policies, Evolutionary Algorithms, AIES 2025
+
 - [Position: The Complexity of Perfect AI Alignment -- Formalizing the RLHF Trilemma](https://arxiv.org/abs/2511.19504)
   - Subramanyam Sahoo, Aman Chadha, Vinija Jain, Divya Chaudhary
   - Keyword: Alignment Bias, Safety, Interpretability
