@@ -622,6 +622,11 @@ format:
   - Keyword: Reward-Augmented Data, DPO, LLMs
   - Code: [Official](https://github.com/shenao-zhang/reward-augmented-preference)
 
+- [Direct Preference Optimization for Neural Machine Translation with Minimum Bayes Risk Decoding](https://aclanthology.org/2024.naacl-short.34/)
+  - Guangyu Yang, Jinghong Chen, Weizhe Lin, Bill Byrne
+  - Keyword: DPO, Automated Preference Data Construction, Minimum Bayes Risk (MBR) Decoding, Neural Machine Translation
+  - Code: [Official](https://github.com/BruceYg/DPO-MBR)
+
 - [The Accuracy Paradox in RLHF: When Better Reward Models Don't Yield Better Language Models](https://aclanthology.org/2024.emnlp-main.174/)
   - Yanjun Chen, Dawei Zhu, Yirong Sun, Xinghao Chen, Wei Zhang, Xiaoyu Shen
   - Keyword: Reward Model Evaluation, Accuracy Paradox, LLM Alignment
