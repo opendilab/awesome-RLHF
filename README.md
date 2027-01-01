@@ -1201,6 +1201,11 @@ format:
   - Amirhossein Kazemnejad, Milad Aghajohari, et al.
   - Keyword: Performant Implementation of RL algorithms for Reasoning, PPO, DPO, RestEM, Monte Carlo Value Estimation 
   - Task: Reasoning tasks including MATH and GSM8K
+- [Local RLHF](https://github.com/InfronAI/Local-RLHF)
+  - InfronAI, adapted from the DeepSpeed-Chat training workflow
+  - Keyword: Supervised fine-tuning, reward modeling, PPO, LoRA
+  - Task: Train a small chat policy from paired preferences and reload the saved actor for inference
+  - Env: Apple Silicon (PyTorch MPS), with a CPU smoke test using a tiny random model
 
 ## Dataset
 ```
